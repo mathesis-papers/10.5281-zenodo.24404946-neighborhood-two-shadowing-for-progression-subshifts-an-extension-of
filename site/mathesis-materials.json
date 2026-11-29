@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "meddaugh-stephens-2025-mixing-small-periodic-sets",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/meddaugh-stephens-2025-mixing-small-periodic-sets",
-  "site_url": "https://papers.trureturing.org/meddaugh-stephens-2025-mixing-small-periodic-sets/",
   "doi": "10.5281/zenodo.24404947",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/meddaugh-stephens-2025-mixing-small-periodic-sets",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/meddaugh-stephens-2025-mixing-small-periodic-sets/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "meddaugh-stephens-2025-mixing-small-periodic-sets"
 }
