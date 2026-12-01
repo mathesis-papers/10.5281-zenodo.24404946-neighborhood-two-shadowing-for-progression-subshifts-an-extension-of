@@ -19,9 +19,9 @@
   "sha256": {
     "CHANGELOG.md": "f71fd583b1ff2890a84c3922f536a64e1c0c817f0941c14c7d98294159daec28",
     "CITATION.cff": "7562a598dba6464d71aadb87079dc44c652a58b0e3b6a3477666e1070b87d45c",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "2ceda39eb60fed2157fc132d2165367fd687175e2784551b82c244adbfd0b1b8",
+    "README.md": "db14bf56cbc87541ade0132bec8398389b87f7c85fe35d49a910c7e25024b3f8",
     "formalization/nodes.json": "0661962becd3c4d739e2ba363487bb7b4ddc1d593faea1380dc135219aeec983",
     "manuscript/mixing-progression-subshift-v2/README.md": "c2f1acd24911686b7b2960a57ffd92fa913d42cb3b2b2da01992bb153519e900",
     "manuscript/mixing-progression-subshift-v2/checks.json": "79a6cbe63560f973d02e127091662ced88e96872fde6af01cb6362e2200834f8",
@@ -32,5 +32,5 @@
     "paper.pdf": "61befad46d22d0938903763f0b950be3695ec05853016c54d546fae65cadab90",
     "source.archive": "5b4413ddacc7fb9509abb21ffa980f07a3b180a2bdbd1723501f8570bbaca5bd"
   },
-  "snapshot_identity": "96c89f56dd0ea9f3f94397e26f433cdc6952dab1b70e69a17473c1121a561a38"
+  "snapshot_identity": "f1e0389313181566254572dca3ef62380737f0eda4af37ea80eda1d12237ddd7"
 }
